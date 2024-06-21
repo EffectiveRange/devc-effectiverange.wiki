@@ -1,6 +1,6 @@
 # Source of configuration
 
-Currently SSH targets are supported by the extension. The SSH targets are sourced from a standard SSH configuration file. In the extension configuration the user can specify the location of the SSH config file, which defaults to `~/.ssh/config`
+Currently SSH targets are supported by the extension. The SSH targets are sourced from a standard [SSH configuration file](https://linux.die.net/man/5/ssh_config). In the extension configuration the user can specify the location of the SSH config file, which defaults to `~/.ssh/config`
 
 ![image](https://github.com/EffectiveRange/devc-effectiverange/assets/171566187/fc9975b0-99c8-485f-ace2-132fb6605c6c)
 
